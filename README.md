@@ -26,24 +26,22 @@ mmo-labs/
 ├── lab1/                 # Основы Python (3 части)
 │   ├── part1/            # notebook.ipynb + report.pdf
 │   ├── part2/
-│   └── part3/
+│   ├── part3/
+│   └── README.md
 ├── lab2/                 # EDA и подготовка данных
-│   ├── notebook.ipynb
-│   ├── main.py           # скрипт с GUI-просмотрщиком графиков
-│   ├── scrap price.csv
-│   ├── figures/
-│   └── report.pdf
 ├── lab3/                 # Градиентный спуск (GD, SGD, L2)
 ├── lab4/                 # Бинарная классификация
 ├── lab5/                 # Дерево решений CART с нуля
 ├── lab6/                 # Градиентный бустинг
 ├── lab7/                 # Кластеризация (k-means, Ward, DBSCAN)
 ├── lab8/                 # CNN для CIFAR-10 + оптимизаторы на NumPy
+├── .gitignore
 ├── LICENSE
-└── README.md
+├── README.md
+└── requirements.txt
 ```
 
-В каждой папке `lab*` лежат `notebook.ipynb` (выполненный ноутбук с выводами), `report.pdf` (отчёт) и README с описанием работы. В lab3–lab7 также сохранены графики в `figures/`, в lab4–lab7 — используемые CSV-датасеты (Bankloan.csv, penguins.csv).
+В каждой папке `lab*` лежат только `notebook.ipynb` (выполненный ноутбук с выводами), `report.pdf` (отчёт) и `README.md` с описанием работы; в `lab1` ноутбуки и отчёты разложены по подпапкам `part1`–`part3`.
 
 ## Запуск
 
@@ -52,17 +50,16 @@ python -m venv .venv
 # Windows: .venv\Scripts\activate
 # Linux/macOS: source .venv/bin/activate
 
-pip install numpy pandas matplotlib seaborn scipy scikit-learn jupyter
+pip install -r requirements.txt
 jupyter notebook
 ```
 
-- **lab2:** `python main.py` (рядом лежит `scrap price.csv`, графики сохраняются в `figures/`), либо `notebook.ipynb`.
-- **lab3–lab7:** открыть `notebook.ipynb` в Jupyter; данные лежат рядом.
+- **lab1–lab7:** открыть `notebook.ipynb` в Jupyter; ноутбуки сохранены с выполненными ячейками и выводами.
 - **lab8:** нужен TensorFlow (`pip install tensorflow`); ноутбук рассчитан на Google Colab (обучение CNN на CPU занимает ~7–13 минут на модель).
 
 ## Примечания
 
-- Датасеты lab2–lab7 небольшие и включены в репозиторий; CIFAR-10 для lab8 загружается автоматически через `keras.datasets.cifar10`.
+- В репозитории хранятся только ноутбуки, отчёты и README. Датасеты lab2–lab7 (`scrap price.csv`, `Bankloan.csv`, `penguins.csv`) в репозиторий не входят — для повторного запуска ноутбуков их нужно положить рядом с ноутбуком. CIFAR-10 для lab8 загружается автоматически через `keras.datasets.cifar10`.
 - Лекционные материалы и архивы не включены.
 - Отчёты PDF — итоговые версии, ноутбуки — с выполненными ячейками и сохранёнными выводами.
 

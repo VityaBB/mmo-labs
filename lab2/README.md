@@ -3,20 +3,16 @@
 Датасет: scrap price.csv (Car Price, 205 наблюдений × 26 признаков).
 
 **Что сделано:**
-- удалены идентификаторы ID и 
-ame;
+- удалены идентификаторы ID и name;
 - реализовано заполнение пропусков (медиана для чисел, мода для категорий) и проверено их отсутствие;
 - выбросы по ключевым признакам удалены по правилу IQR (205 → 186 строк), вторичные признаки ограничены (winsorization);
-- сгенерировано 5 новых признаков: power_to_weight, engine_per_cylinder, vg_mpg, car_volume, hp_per_liter;
+- сгенерировано 5 новых признаков: power_to_weight, engine_per_cylinder, avg_mpg, car_volume, hp_per_liter;
 - категориальные признаки закодированы One-Hot Encoding, добавлена бинаризация high_power;
 - выполнены StandardScaler и MinMaxScaler;
 - построено 6 графиков: boxplot до/после, распределения, тепловая карта корреляций, сравнение масштабирования, пропуски.
 
 **Результат:** 186 × 42 признака, 0 пропусков и выбросов; сильнейшая связь с ценой — curbweight (r = 0.835), carwidth (0.766), horsepower (0.749).
 
-**Файлы:** 
-otebook.ipynb, main.py (скрипт с GUI-просмотрщиком), 
-eport.pdf, igures/, scrap price.csv.
+**Файлы:** `notebook.ipynb`, `report.pdf`. Датасет `scrap price.csv` в репозиторий не входит.
 
-**Запуск:** pip install -r requirements.txt, затем python main.py или открыть 
-otebook.ipynb.
+**Запуск:** открыть `notebook.ipynb` в Jupyter.

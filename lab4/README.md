@@ -20,6 +20,6 @@
 
 Лучшая модель — логистическая регрессия (CV ROC-AUC 0.832 ± 0.020).
 
-**Файлы:** 
-otebook.ipynb, 
-eport.pdf, Bankloan.csv.
+**Файлы:** `notebook.ipynb`, `report.pdf`.
+
+**Запуск:** открыть `notebook.ipynb` в Jupyter.

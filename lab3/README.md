@@ -11,6 +11,6 @@
 
 **Результат:** веса GD совпадают с OLS и LinearRegression (макс. расхождение 1.6e-8); GD сходится за 52 итерации, RMSE test 13.82; SGD быстрее по эпохам, но шумный; лучшее λ = 0.695 (MSE test 0.01817), расхождение с Ridge до 7e-8.
 
-**Файлы:** 
-otebook.ipynb, 
-eport.pdf, igures/.
+**Файлы:** `notebook.ipynb`, `report.pdf`.
+
+**Запуск:** открыть `notebook.ipynb` в Jupyter.

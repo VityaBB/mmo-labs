@@ -8,6 +8,6 @@
 
 **Результат:** 15 узлов, глубина 3; прогнозы на train и test совпадают полностью (0 различий); accuracy test 0.7476, precision 0.5357, recall 0.2727, F1 0.3614 — идентично sklearn; структура деревьев совпадает узел в узел.
 
-**Файлы:** 
-otebook.ipynb, 
-eport.pdf, Bankloan.csv, igures/.
+**Файлы:** `notebook.ipynb`, `report.pdf`.
+
+**Запуск:** открыть `notebook.ipynb` в Jupyter.

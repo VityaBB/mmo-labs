@@ -20,6 +20,4 @@
 
 **Результат:** Adam — loss 0.1258, val accuracy 0.950; AdamW — 0.1326 / 0.950 и меньшая норма смещения весов (6.09 против 6.46); AMSGrad, Adamax и AdaDelta уступают по скорости сходимости за 50 итераций.
 
-**Файлы:** 
-otebook.ipynb, 
-eport.pdf. Ноутбук рассчитан на Google Colab (TensorFlow 2.20, обучение CNN на CPU ~7–13 мин на модель).
+**Файлы:** `notebook.ipynb`, `report.pdf`. Ноутбук рассчитан на Google Colab (TensorFlow 2.20, обучение CNN на CPU ~7–13 мин на модель).

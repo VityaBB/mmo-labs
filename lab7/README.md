@@ -3,7 +3,7 @@
 **Датасет:** penguins.csv (344 наблюдения, 4 числовых признака).
 
 **Что сделано:**
-- очистка: удалены 2 строки с пропусками и 2 выброса (lipper_length_mm = 5000 и −132 мм) по IQR → 340 наблюдений;
+- очистка: удалены 2 строки с пропусками и 2 выброса (flipper_length_mm = 5000 и −132 мм) по IQR → 340 наблюдений;
 - z-стандартизация признаков;
 - PCA: первые 2 компоненты объясняют 88.45% дисперсии (PC1 68.94%, PC2 19.51%);
 - k-means: подбор k = 2…10 по inertia, silhouette, Calinski–Harabasz, Davies–Bouldin; выбрано k = 3;
@@ -20,6 +20,6 @@
 
 ARI: k-means ↔ Ward 0.795; k-means ↔ DBSCAN 0.878.
 
-**Файлы:** 
-otebook.ipynb, 
-eport.pdf, penguins.csv, igures/, make_figures.py (перерисовка графиков для отчёта).
+**Файлы:** `notebook.ipynb`, `report.pdf`.
+
+**Запуск:** открыть `notebook.ipynb` в Jupyter.

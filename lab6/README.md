@@ -5,10 +5,8 @@
 **Что сделано:**
 - подготовка данных Bankloan.csv: удалены 450 строк без метки, пропусков и дубликатов не осталось (700 строк, 26.1% дефолтов); ed — порядковый признак, масштабирование деревьям не требуется;
 - обучена базовая GradientBoostingClassifier (параметры по умолчанию);
-- выполнен GridSearchCV (27 комбинаций 
-_estimators, learning_rate, max_depth, 5-fold CV, метрика F1 по классу «дефолт»);
-- исследовано совместное влияние learning_rate и 
-_estimators на F1;
+- выполнен GridSearchCV (27 комбинаций n_estimators, learning_rate, max_depth, 5-fold CV, метрика F1 по классу «дефолт»);
+- исследовано совместное влияние learning_rate и n_estimators на F1;
 - проанализирована важность признаков.
 
 **Результат:**
@@ -18,9 +16,8 @@ _estimators на F1;
 | Базовая | 0.8143 | 0.6571 | 0.6216 | 0.6389 |
 | После GridSearchCV | **0.8286** | **0.6970** | 0.6216 | **0.6571** |
 
-Лучшие параметры: learning_rate=0.2, 
-_estimators=50, max_depth=3. Топ-признаки: debtinc (0.248), employ (0.204), creddebt (0.161).
+Лучшие параметры: learning_rate=0.2, n_estimators=50, max_depth=3. Топ-признаки: debtinc (0.248), employ (0.204), creddebt (0.161).
 
-**Файлы:** 
-otebook.ipynb, 
-eport.pdf, Bankloan.csv, igures/.
+**Файлы:** `notebook.ipynb`, `report.pdf`.
+
+**Запуск:** открыть `notebook.ipynb` в Jupyter.
